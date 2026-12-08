@@ -1,0 +1,19 @@
+# Repository metadata and local virtual environment
+.git/
+.gitignore
+frontend_venv/
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+
+# Local environment variables and private keys
+.env
+.env.*
+*.pem
+*.key
+
+# OS metadata
+Desktop.ini
+Thumbs.db
+.DS_Store

@@ -1,0 +1,19 @@
+services:
+  frontend:
+    build: 
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: streamlit_frontend
+    ports:
+      - "8501:8501"
+    environment:
+      PREDICTION_API_URL: http://api:8000/predict
+    depends_on:
+      - api
+  api:
+    build: 
+      context: ./fastapi_app
+      dockerfile: Dockerfile
+    container_name: insurance_api
+    ports:
+      - "8000:8000"

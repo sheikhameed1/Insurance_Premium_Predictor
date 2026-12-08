@@ -1,0 +1,19 @@
+# Local Python environment
+api_venv/
+frontend_venv/
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+
+# Local environment variables and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS metadata generated inside this folder
+Desktop.ini
+Thumbs.db
+.DS_Store
